@@ -158,10 +158,8 @@ const canReviewProduct = async (
       });
     }
 
-    return res.status(200).json({
-      success: true,
-      data: { canReview: true },
-    });
+    next()
+    
   } catch (error) {
     console.error("Error checking review eligibility:", error);
     next({ status: 500, success: false, message: "Internal server error!" });

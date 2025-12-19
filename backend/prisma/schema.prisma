@@ -184,7 +184,7 @@ model Review {
   productId String   @db.ObjectId
   product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
   
-  rating    Int    
+  rating    Float    
   comment   String?
   
   createdAt DateTime @default(now())

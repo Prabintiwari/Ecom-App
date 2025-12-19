@@ -114,8 +114,7 @@ const updateOrderStatusSchema = z.object({
 const createReviewSchema = z.object({
   productId: z.string().regex(/^[0-9a-fA-F]{24}$/, "Invalid product ID"),
   rating: z
-    .number()
-    .int()
+    .coerce.number()
     .min(1, "Rating must be at least 1")
     .max(5, "Rating must be at most 5"),
   comment: z
@@ -126,7 +125,7 @@ const createReviewSchema = z.object({
 });
 
 const updateReviewSchema = z.object({
-  rating: z.number().int().min(1).max(5).optional(),
+  rating: z.coerce.number().min(1).max(5).optional(),
   comment: z.string().min(5).max(500).optional(),
 });
 

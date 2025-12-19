@@ -10,6 +10,7 @@ import registration_otp_template from "../templets/userEmailTemplet/registration
 import Password_Reset_OTP from "../templets/userEmailTemplet/forgot_password_otp";
 import passwordResetSuccessEmail from "../templets/userEmailTemplet/passwordResetSuccessfully";
 
+
 const register = async (req: Request, res: Response, next: NextFunction) => {
   try {
     const validatedData = registerSchema.parse(req.body);
@@ -52,18 +53,18 @@ const register = async (req: Request, res: Response, next: NextFunction) => {
         },
       });
     }
-
-    next({
-      status: 200,
-      success: true,
-      message: `otp sends successfully to ${validatedData.email}`,
-    });
     await transporter.sendMail({
       from: `"Ecom-App Team" <${process.env.SMTP_USER}>`,
       to: `${validatedData.email}`,
       subject: "Your registration OTP!",
       text: "Here is your registration OTP!",
       html: registration_otp_template(otp, validatedData.name),
+    });
+    next({
+      status: 200,
+      success: true,
+      message: `otp sends successfully to ${validatedData.email}`,
+      data: { email: validatedData.email },
     });
   } catch (error) {
     console.error("Registration error:", error);
@@ -76,6 +77,8 @@ const verifyRegistration = async (
   res: Response,
   next: NextFunction
 ) => {
+  console.log("verifyRegistration called"); // Add this
+  console.log("Body:", req.body);
   try {
     const { email, otp } = req.body;
     if (!email || !otp) {
@@ -85,6 +88,7 @@ const verifyRegistration = async (
         message: "Email and otp is required!",
       });
     }
+    console.log(otp);
     // Check if user exists
     const existingTempUser = await prisma.tempUser.findUnique({
       where: { email },

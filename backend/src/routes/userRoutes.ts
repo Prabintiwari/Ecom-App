@@ -26,7 +26,7 @@ import { AdminOnly, authenticateToken } from "../middleware/auth";
 const router = Router();
 
 // Signup
-router.post("/signup", validate(registerSchema), register);
+router.post("/register", validate(registerSchema), register);
 router.post("/verify-register", verifyRegistration);
 router.post("/resend-otp", resendOtp);
 
