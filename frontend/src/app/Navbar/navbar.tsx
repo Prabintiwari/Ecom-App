@@ -71,7 +71,7 @@ const Navbar: React.FC = () => {
 
         <button
           className={`border px-4 py-1 text-sm font-light rounded-full transition-all ${
-            isScrolled ? "text-black" : "text-white"
+            isScrolled ? "text-black border-gray-900" : "text-white"
           }`}
         >
           New Launch

@@ -51,11 +51,11 @@ const HeroSection = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 pt-4">
-              <button className="flex items-center justify-center gap-3 rounded-xl bg-[#ff9428]  hover:bg-[#e07b1f] text-white py-3 px-8 sm:px-10 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 group w-full sm:w-auto">
+              <button className="flex items-center justify-center gap-3 rounded-xl bg-[#ff9428]  hover:bg-[#e07b1f] text-white py-3 px-8 sm:px-10 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-103 transition-all duration-300 group w-full sm:w-auto">
                 <span className="text-sm sm:text-base">Shop Now</span>
               </button>
 
-              <button className="flex items-center justify-center gap-3 rounded-xl border-2 border-white text-white py-3 px-8 font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 hover:scale-105 backdrop-blur-sm bg-white/10 w-full sm:w-auto">
+              <button className="flex items-center justify-center gap-3 rounded-xl border-2 border-white text-white py-3 px-8 font-semibold hover:bg-white hover:text-gray-900 transition-all duration-300 hover:scale-103 backdrop-blur-sm bg-white/10 w-full sm:w-auto">
                 <span className="text-sm sm:text-base">Explore Deals</span>
               </button>
             </div>
