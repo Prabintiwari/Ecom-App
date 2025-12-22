@@ -94,7 +94,7 @@ const Navbar: React.FC = () => {
         </svg>
 
         <button
-          className={`px-8 py-2.5 rounded-full ml-4 transition-all duration-500 ${
+          className={`px-8 py-2.5 rounded-full font-bold ml-4 transition-all duration-500 ${
             isScrolled ? "text-white bg-black" : "bg-white text-black"
           }`}
         >
