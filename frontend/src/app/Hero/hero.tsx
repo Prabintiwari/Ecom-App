@@ -22,9 +22,9 @@ const HeroSection = () => {
           className="absolute inset-0 w-full h-full object-cover"
           quality={90}
         />
-        {/* Gradient Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/20 via-black/30 to-black/40"></div>
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+        {/* linear Overlays */}
+        <div className="absolute inset-0 bg-linear-to-r from-black/20 via-black/30 to-black/40"></div>
+        <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent"></div>
         {/* Subtle Grain Effect */}
         <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg viewBox=%220 0 400 400%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noise%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%221%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noise)%22 opacity=%220.03%22/%3E%3C/svg%3E')] opacity-30"></div>
       </div>
@@ -41,7 +41,7 @@ const HeroSection = () => {
             <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-bold leading-tight">
               Everything Nepal Shops.
               <br />
-              <span className="text-indigo-400">Kartmandu</span> Delivers.
+              <span className="text-[#ff9428]">Kartmandu</span> Delivers.
             </h1>
 
             <p className="text-lg md:text-xl text-white/90 leading-relaxed max-w-2xl">
@@ -51,7 +51,7 @@ const HeroSection = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 pt-4">
-              <button className="flex items-center justify-center gap-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white py-3 px-8 sm:px-10 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 group w-full sm:w-auto">
+              <button className="flex items-center justify-center gap-3 rounded-xl bg-[#ff9428]  hover:bg-[#e07b1f] text-white py-3 px-8 sm:px-10 font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 group w-full sm:w-auto">
                 <span className="text-sm sm:text-base">Shop Now</span>
               </button>
 
